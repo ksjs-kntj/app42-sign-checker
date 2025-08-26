@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>app42-sign-checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>app42-sign-checker</h1>
+
+    <!-- アプリの説明 -->
+    <p class="description">
+      このアプリは、入力した数値が <strong>正の数</strong> か <strong>負の数</strong> か <strong>ゼロ</strong> かを判定して表示します。
+    </p>
+
+    <div class="field">
+      <label for="numInput">数値を入力</label>
+      <input id="numInput" type="text" inputmode="decimal" placeholder="例: -3, 0, 12">
+    </div>
+
+    <div class="actions">
+      <button id="btn">判定</button>
+    </div>
+
+    <div class="panel">
+      <p id="status" class="status">ステータス: -</p>
+      <p id="result" class="result">結果: -</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
